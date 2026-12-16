@@ -1,0 +1,7 @@
+{
+  "name": "teamkit-decisions",
+  "version": "0.1.0",
+  "description": "Decisions log in .claude/decisions.md, reminded each session",
+  "author": { "name": "Team Kit" },
+  "license": "MIT"
+}

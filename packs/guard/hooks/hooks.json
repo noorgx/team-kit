@@ -1,0 +1,8 @@
+{
+  "description": "Deny destructive commands and secret-file access",
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Bash|Read|Edit|Write", "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/guard.mjs\"", "timeout": 10 }] }
+    ]
+  }
+}

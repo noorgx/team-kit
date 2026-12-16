@@ -1,0 +1,7 @@
+{
+  "name": "teamkit-evidence-gate",
+  "version": "0.1.0",
+  "description": "Require a Checked: line before claiming a result",
+  "author": { "name": "Team Kit" },
+  "license": "MIT"
+}

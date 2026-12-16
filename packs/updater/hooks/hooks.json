@@ -1,0 +1,4 @@
+{
+  "description": "Tell the session when a newer team kit release exists",
+  "hooks": { "SessionStart": [{ "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/update-check.mjs\"", "timeout": 5 }] }] }
+}

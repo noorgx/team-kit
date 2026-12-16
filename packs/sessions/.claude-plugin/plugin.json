@@ -1,0 +1,7 @@
+{
+  "name": "teamkit-sessions",
+  "version": "0.1.0",
+  "description": "Session index for the VS Code session panel",
+  "author": { "name": "Team Kit" },
+  "license": "MIT"
+}

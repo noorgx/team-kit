@@ -1,0 +1,7 @@
+{
+  "name": "teamkit-updater",
+  "version": "0.1.0",
+  "description": "Notice of new team kit releases at session start",
+  "author": { "name": "Team Kit" },
+  "license": "MIT"
+}

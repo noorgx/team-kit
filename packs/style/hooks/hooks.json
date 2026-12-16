@@ -1,0 +1,4 @@
+{
+  "description": "Team writing rules on every final reply",
+  "hooks": { "Stop": [{ "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/style.mjs\"", "timeout": 10 }] }] }
+}

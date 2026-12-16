@@ -1,0 +1,7 @@
+{
+  "name": "teamkit-guard",
+  "version": "0.1.0",
+  "description": "Deny destructive commands and secret-file access",
+  "author": { "name": "Team Kit" },
+  "license": "MIT"
+}

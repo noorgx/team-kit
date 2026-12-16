@@ -1,0 +1,7 @@
+{
+  "description": "Log decisions from prompts and remind each session",
+  "hooks": {
+    "UserPromptSubmit": [{ "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/decisions.mjs\"", "timeout": 10 }] }],
+    "SessionStart": [{ "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/decisions.mjs\"", "timeout": 10 }] }]
+  }
+}
