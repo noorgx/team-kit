@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(./**/*.pem)", "Bash(git push --force:*)"],
+    "allow": ["Bash(npm test:*)", "Bash(git status)", "Bash(git diff:*)", "Bash(git log:*)"]
+  },
+  "env": { "TEAMKIT_STYLE_WORDS": "seamless,robust,leverage,cutting-edge,elevate,unlock,delve" },
+  "outputStyle": "Concise"
+}

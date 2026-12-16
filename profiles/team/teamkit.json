@@ -1,0 +1,20 @@
+{
+  "name": "acme-engineering",
+  "version": "0.1.0",
+  "packs": [
+    "guard",
+    "evidence-gate",
+    "style",
+    "decisions",
+    "updater",
+    "sessions"
+  ],
+  "locked": [
+    "permissions.deny",
+    "hooks",
+    "rules/security.md"
+  ],
+  "release": {
+    "repo": "acme/team-kit"
+  }
+}

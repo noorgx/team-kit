@@ -1,0 +1,5 @@
+{
+  "postgres": { "command": "teamkit-mcp-postgres", "args": [], "env": { "DATABASE_URL": "${TEAMKIT_PG_URL}" } },
+  "github": { "command": "npx", "args": ["-y", "teamkit-mcp-servers", "teamkit-mcp-github"], "env": { "GITHUB_TOKEN": "${GITHUB_TOKEN}" } },
+  "jira": { "command": "npx", "args": ["-y", "teamkit-mcp-servers", "teamkit-mcp-jira"], "env": { "JIRA_BASE_URL": "${JIRA_BASE_URL}", "JIRA_EMAIL": "${JIRA_EMAIL}", "JIRA_API_TOKEN": "${JIRA_API_TOKEN}" } }
+}
