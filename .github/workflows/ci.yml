@@ -1,0 +1,50 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+
+jobs:
+  node:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix: { os: [ubuntu-latest, windows-latest, macos-latest] }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: "22" }
+      - run: cd cli && npm ci && npm test
+      - run: node --test tests/packs/packs.test.mjs
+      - run: cd mcp/servers-ts && npm ci && npm test
+      - run: cd evals && npm ci && npm test
+      - run: cd vscode && npm ci && npm test
+      - run: node cli/dist/src/cli.js scan .
+      - run: node cli/dist/src/cli.js marketplace check --kit .
+
+  rust:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: mcp/postgres-rs } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+        with: { components: clippy, rustfmt }
+      - run: cargo fmt --check && cargo clippy --all-targets -- -D warnings && cargo test --locked
+
+  postgres-e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: "22" }
+      - run: docker network create tk-e2e && docker run -d --name tk-pg --network tk-e2e -e POSTGRES_PASSWORD=admin -e POSTGRES_DB=shop postgres:17-alpine
+      - run: docker build -t teamkit-mcp-postgres mcp/postgres-rs
+      - run: docker exec tk-pg pg_isready -t 60 -U postgres && sleep 2 && docker exec -i tk-pg psql -U postgres -d shop < scripts/fixtures/shop.sql
+      - run: cd mcp/servers-ts && npm ci && cd ../.. && node scripts/mcp-postgres-e2e.mjs
+
+  plugins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: "22" }
+      - run: npm i -g @anthropic-ai/claude-code
+      - run: for p in packs/*/; do claude plugin validate "$p" --strict; done && claude plugin validate . --strict

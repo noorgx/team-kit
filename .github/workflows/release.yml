@@ -1,0 +1,45 @@
+name: release
+on:
+  push: { tags: ["v*"] }
+
+permissions: { contents: write }
+
+jobs:
+  mcp-postgres:
+    strategy:
+      matrix:
+        include:
+          - { os: ubuntu-latest, target: x86_64-unknown-linux-gnu, ext: "" }
+          - { os: macos-latest, target: aarch64-apple-darwin, ext: "" }
+          - { os: windows-latest, target: x86_64-pc-windows-msvc, ext: ".exe" }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+        with: { targets: "${{ matrix.target }}" }
+      - run: cargo build --release --locked --target ${{ matrix.target }}
+        working-directory: mcp/postgres-rs
+      - run: cp mcp/postgres-rs/target/${{ matrix.target }}/release/teamkit-mcp-postgres${{ matrix.ext }} teamkit-mcp-postgres-${{ matrix.target }}${{ matrix.ext }}
+        shell: bash
+      - uses: actions/upload-artifact@v5
+        with: { name: "mcp-${{ matrix.target }}", path: "teamkit-mcp-postgres-*" }
+
+  release:
+    needs: mcp-postgres
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: "22" }
+      - name: Version in teamkit.json must match the tag
+        run: test "v$(node -p "require('./profiles/team/teamkit.json').version")" = "${GITHUB_REF_NAME}"
+      - run: cd cli && npm ci && npm run build
+      - name: Pin the marketplace to this commit and secret-scan the bundle inputs
+        run: node cli/dist/src/cli.js marketplace pin --kit . --sha "$GITHUB_SHA" && node cli/dist/src/cli.js scan profiles && node cli/dist/src/cli.js scan packs
+      - run: node cli/dist/src/cli.js bundle --kit . --out dist
+      - run: cd vscode && npm ci && npx @vscode/vsce@3 package --no-dependencies -o ../dist/
+      - uses: actions/download-artifact@v5
+        with: { path: dist, pattern: "mcp-*", merge-multiple: true }
+      - run: cd dist && sha256sum teamkit-mcp-postgres-* *.vsix >> SHA256SUMS && cat SHA256SUMS
+      - run: gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --generate-notes
+        env: { GH_TOKEN: "${{ github.token }}" }
