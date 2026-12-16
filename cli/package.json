@@ -1,0 +1,15 @@
+{
+  "name": "teamkit",
+  "version": "0.1.0",
+  "description": "One versioned Claude Code setup for a whole team: profiles, installer, updates, hook packs",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "teamkit": "dist/cli.js" },
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test \"dist/test/**/*.test.js\"",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": { "@types/node": "^22", "typescript": "^5.9" }
+}
