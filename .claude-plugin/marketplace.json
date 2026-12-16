@@ -1,0 +1,83 @@
+{
+  "name": "teamkit",
+  "owner": {
+    "name": "Team Kit"
+  },
+  "metadata": {
+    "description": "Hook packs of the team kit, pinned by commit"
+  },
+  "plugins": [
+    {
+      "name": "teamkit-guard",
+      "description": "Deny destructive commands and secret-file access",
+      "version": "0.1.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/acme/team-kit.git",
+        "path": "packs/guard",
+        "ref": "v0.1.0",
+        "sha": "0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "name": "teamkit-evidence-gate",
+      "description": "Require a Checked: line before claiming a result",
+      "version": "0.1.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/acme/team-kit.git",
+        "path": "packs/evidence-gate",
+        "ref": "v0.1.0",
+        "sha": "0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "name": "teamkit-style",
+      "description": "Team writing rules on every reply",
+      "version": "0.1.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/acme/team-kit.git",
+        "path": "packs/style",
+        "ref": "v0.1.0",
+        "sha": "0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "name": "teamkit-decisions",
+      "description": "Decisions log in .claude/decisions.md, reminded each session",
+      "version": "0.1.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/acme/team-kit.git",
+        "path": "packs/decisions",
+        "ref": "v0.1.0",
+        "sha": "0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "name": "teamkit-updater",
+      "description": "Notice of new team kit releases at session start",
+      "version": "0.1.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/acme/team-kit.git",
+        "path": "packs/updater",
+        "ref": "v0.1.0",
+        "sha": "0000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "name": "teamkit-sessions",
+      "description": "Session index for the VS Code session panel",
+      "version": "0.1.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/acme/team-kit.git",
+        "path": "packs/sessions",
+        "ref": "v0.1.0",
+        "sha": "0000000000000000000000000000000000000000"
+      }
+    }
+  ]
+}
