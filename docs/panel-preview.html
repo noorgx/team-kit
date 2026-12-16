@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'nonce-x';">
+<style>:root{--vscode-font-family:Segoe UI,system-ui,sans-serif;--vscode-font-size:13px;--vscode-foreground:#cccccc;--vscode-descriptionForeground:#9d9d9d;--vscode-panel-border:#2b2b2b;--vscode-sideBarSectionHeader-background:#252526;--vscode-button-background:#0e639c;--vscode-button-foreground:#fff;--vscode-button-secondaryBackground:#3a3d41;--vscode-button-secondaryForeground:#ccc}body{background:#1e1e1e}
+  body { font-family: var(--vscode-font-family); font-size: var(--vscode-font-size); color: var(--vscode-foreground); padding: 12px 16px; }
+  h1 { font-size: 1.15em; margin: 0 0 4px; } .muted { color: var(--vscode-descriptionForeground); }
+  .stats { margin-bottom: 12px; } table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--vscode-panel-border); }
+  td { padding: 6px 8px; border-bottom: 1px solid var(--vscode-panel-border); vertical-align: top; }
+  tr.group td { font-weight: 600; background: var(--vscode-sideBarSectionHeader-background); }
+  .clip { max-width: 620px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .num { text-align: right; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+  .dot.active { background: var(--vscode-testing-iconPassed, #3fb950); } .dot.idle { background: var(--vscode-editorWarning-foreground, #d29922); } .dot.ended { border: 1px solid var(--vscode-descriptionForeground); }
+  button { background: var(--vscode-button-background); color: var(--vscode-button-foreground); border: none; padding: 3px 10px; margin-right: 6px; cursor: pointer; border-radius: 2px; }
+  button.secondary { background: var(--vscode-button-secondaryBackground); color: var(--vscode-button-secondaryForeground); }
+  .actions { white-space: nowrap; }
+</style></head><body>
+<h1>Claude Code sessions</h1>
+<div class="stats muted">3 sessions in 2 projects · 2 active</div>
+<table><thead><tr><th>State</th><th>Last activity</th><th class="num">Prompts</th><th>Last prompt / reply</th><th></th></tr></thead><tbody>
+    <tr class="group"><td colspan="5">web-app <span class="muted">1 session</span></td></tr>
+    <tr>
+      <td><span class="dot active" title="active"></span>active</td>
+      <td title="2026-12-16T12:10:38.874Z">now</td>
+      <td class="num">1</td>
+      <td><div class="clip">Review the diff on feature/checkout before I open the PR</div><div class="clip muted">2 findings: missing auth check on PUT /cart/:id (any user can edit any cart); price rounding uses float.</div></td>
+      <td class="actions"><button data-cmd="resume" data-id="c41a9e07-5d3b-4f62-8b1e-0a7c2d9f4e55" data-cwd="/work/web-app">Resume</button><button class="secondary" data-cmd="copy" data-id="c41a9e07-5d3b-4f62-8b1e-0a7c2d9f4e55">Copy id</button></td>
+    </tr>
+    <tr class="group"><td colspan="5">billing-service <span class="muted">2 sessions</span></td></tr>
+    <tr>
+      <td><span class="dot ended" title="ended"></span>ended</td>
+      <td title="2026-12-16T12:10:38.669Z">now</td>
+      <td class="num">1</td>
+      <td><div class="clip">Draft release notes since v2.7.0</div><div class="clip muted"></div></td>
+      <td class="actions"><button data-cmd="resume" data-id="0b8d4f61-2c7e-4a19-9e33-7d5a1f0c6b22" data-cwd="/work/billing-service">Resume</button><button class="secondary" data-cmd="copy" data-id="0b8d4f61-2c7e-4a19-9e33-7d5a1f0c6b22">Copy id</button></td>
+    </tr><tr>
+      <td><span class="dot active" title="active"></span>active</td>
+      <td title="2026-12-16T12:10:38.430Z">now</td>
+      <td class="num">1</td>
+      <td><div class="clip">Refunds over 30 days fail with a 500. Find the cause and fix it with a test.</div><div class="clip muted">Fixed: the refund window used created_at instead of captured_at. Checked: npm test, 214 passed; a 45-day refund returns 200.</div></td>
+      <td class="actions"><button data-cmd="resume" data-id="7f3c1e2a-91b4-4d8e-a2f0-5b1c9d4e8a10" data-cwd="/work/billing-service">Resume</button><button class="secondary" data-cmd="copy" data-id="7f3c1e2a-91b4-4d8e-a2f0-5b1c9d4e8a10">Copy id</button></td>
+    </tr></tbody></table>
+</body></html>
