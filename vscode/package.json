@@ -1,0 +1,59 @@
+{
+  "name": "teamkit-sessions",
+  "displayName": "Team Kit: Claude Code sessions",
+  "description": "See your Claude Code sessions across projects: what was asked, the last reply, active or ended; resume one in a terminal",
+  "version": "0.1.0",
+  "publisher": "teamkit",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "dist/src/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "teamkit.sessions.open",
+        "title": "Team Kit: Show Claude Code sessions"
+      },
+      {
+        "command": "teamkit.sessions.refresh",
+        "title": "Team Kit: Refresh sessions"
+      }
+    ],
+    "configuration": {
+      "title": "Team Kit",
+      "properties": {
+        "teamkit.configDir": {
+          "type": "string",
+          "default": "",
+          "description": "Claude Code config dir (default: CLAUDE_CONFIG_DIR or ~/.claude)"
+        },
+        "teamkit.activeMinutes": {
+          "type": "number",
+          "default": 15,
+          "description": "A session with activity this recent and no end event shows as active"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test \"dist/test/**/*.test.js\"",
+    "package": "vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/vscode": "^1.95.0",
+    "typescript": "^5.9"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/acme/team-kit.git"
+  }
+}
