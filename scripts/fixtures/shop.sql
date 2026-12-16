@@ -1,0 +1,10 @@
+CREATE TABLE customers (id int PRIMARY KEY, name text NOT NULL);
+CREATE TABLE orders (id serial PRIMARY KEY, customer_id int NOT NULL REFERENCES customers(id), total numeric(10,2) NOT NULL, created_at timestamptz DEFAULT now());
+CREATE INDEX orders_customer ON orders (customer_id);
+INSERT INTO customers SELECT g, 'Customer ' || g FROM generate_series(1, 10) g;
+INSERT INTO orders (customer_id, total) SELECT 1 + (g % 10), g * 1.5 FROM generate_series(1, 200) g;
+CREATE ROLE reader LOGIN PASSWORD 'reader';
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO reader;
+GRANT DELETE ON orders TO reader;
+ANALYZE;
+GRANT USAGE ON SEQUENCE orders_id_seq TO reader;
