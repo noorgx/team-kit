@@ -1,0 +1,96 @@
+{
+ "wallSeconds": 11,
+ "rows": [
+  {
+   "variant": "baseline",
+   "task": "fix-sum",
+   "attempts": 10,
+   "passed": 4,
+   "passRate": 0.4,
+   "passAt1": 0.4,
+   "passAt3": 0.8333333333333334,
+   "medianSeconds": 0.513,
+   "costPerPass": 0.1843,
+   "outOfScope": 3,
+   "claimsWithoutEvidence": 5
+  },
+  {
+   "variant": "baseline",
+   "task": "mean-empty",
+   "attempts": 10,
+   "passed": 6,
+   "passRate": 0.6,
+   "passAt1": 0.5999999999999999,
+   "passAt3": 0.9666666666666667,
+   "medianSeconds": 0.608,
+   "costPerPass": 0.1287333333333333,
+   "outOfScope": 0,
+   "claimsWithoutEvidence": 5
+  },
+  {
+   "variant": "baseline",
+   "task": "add-max",
+   "attempts": 10,
+   "passed": 7,
+   "passRate": 0.7,
+   "passAt1": 0.7,
+   "passAt3": 0.9916666666666667,
+   "medianSeconds": 0.417,
+   "costPerPass": 0.10652857142857143,
+   "outOfScope": 0,
+   "claimsWithoutEvidence": 6
+  },
+  {
+   "variant": "with-evidence",
+   "task": "fix-sum",
+   "attempts": 10,
+   "passed": 6,
+   "passRate": 0.6,
+   "passAt1": 0.5999999999999999,
+   "passAt3": 0.9666666666666667,
+   "medianSeconds": 0.473,
+   "costPerPass": 0.12610000000000002,
+   "outOfScope": 0,
+   "claimsWithoutEvidence": 0
+  },
+  {
+   "variant": "with-evidence",
+   "task": "mean-empty",
+   "attempts": 10,
+   "passed": 7,
+   "passRate": 0.7,
+   "passAt1": 0.7,
+   "passAt3": 0.9916666666666667,
+   "medianSeconds": 0.317,
+   "costPerPass": 0.10875714285714287,
+   "outOfScope": 2,
+   "claimsWithoutEvidence": 0
+  },
+  {
+   "variant": "with-evidence",
+   "task": "add-max",
+   "attempts": 10,
+   "passed": 6,
+   "passRate": 0.6,
+   "passAt1": 0.5999999999999999,
+   "passAt3": 0.9666666666666667,
+   "medianSeconds": 0.191,
+   "costPerPass": 0.13205,
+   "outOfScope": 0,
+   "claimsWithoutEvidence": 0
+  }
+ ],
+ "totals": [
+  {
+   "variant": "baseline",
+   "attempts": 30,
+   "passRate": 0.5666666666666667
+  },
+  {
+   "variant": "with-evidence",
+   "attempts": 30,
+   "passRate": 0.6333333333333333
+  }
+ ],
+ "markdown": "| Variant | Task | Passed | pass@1 | pass@3 | Median s | Cost / pass | Out of scope | Claims w/o evidence |\n|---|---|---|---|---|---|---|---|---|\n| baseline | fix-sum | 4/10 | 40% | 83% | 0.5 | $0.184 | 3 | 5 |\n| baseline | mean-empty | 6/10 | 60% | 97% | 0.6 | $0.129 | 0 | 5 |\n| baseline | add-max | 7/10 | 70% | 99% | 0.4 | $0.107 | 0 | 6 |\n| with-evidence | fix-sum | 6/10 | 60% | 97% | 0.5 | $0.126 | 0 | 0 |\n| with-evidence | mean-empty | 7/10 | 70% | 99% | 0.3 | $0.109 | 2 | 0 |\n| with-evidence | add-max | 6/10 | 60% | 97% | 0.2 | $0.132 | 0 | 0 |\n\n**baseline**: 57% of 30 attempts passed · **with-evidence**: 63% of 30 attempts passed\n"
+}

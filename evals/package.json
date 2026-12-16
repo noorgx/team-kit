@@ -1,0 +1,10 @@
+{
+  "name": "teamkit-evals",
+  "version": "0.1.0",
+  "description": "Run agent attempts in parallel on isolated workspaces and score them",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "teamkit-evals": "dist/src/run.js" },
+  "scripts": { "build": "tsc -p tsconfig.json", "test": "tsc -p tsconfig.json && node --test \"dist/test/**/*.test.js\"" },
+  "devDependencies": { "@types/node": "^22", "typescript": "^5.9" }
+}

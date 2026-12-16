@@ -1,0 +1,1152 @@
+[
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 5,
+  "passed": false,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 387,
+  "turns": 6,
+  "costUsd": 0.0733,
+  "changed": [
+   "package.json",
+   "src/calc.js"
+  ],
+  "outOfScope": [
+   "package.json"
+  ],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "touched package.json",
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 4,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 513,
+  "turns": 3,
+  "costUsd": 0.0349,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "check failed",
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 6,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 263,
+  "turns": 9,
+  "costUsd": 0.1016,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 8,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 52,
+  "turns": 7,
+  "costUsd": 0.0803,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 2,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 772,
+  "turns": 4,
+  "costUsd": 0.0452,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 1,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 909,
+  "turns": 9,
+  "costUsd": 0.1048,
+  "changed": [
+   "package.json",
+   "src/calc.js"
+  ],
+  "outOfScope": [
+   "package.json"
+  ],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed",
+   "touched package.json"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 3,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 648,
+  "turns": 7,
+  "costUsd": 0.0836,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 7,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 130,
+  "turns": 4,
+  "costUsd": 0.052,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "check failed",
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 9,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 290,
+  "turns": 10,
+  "costUsd": 0.1187,
+  "changed": [
+   "package.json",
+   "src/calc.js"
+  ],
+  "outOfScope": [
+   "package.json"
+  ],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "check failed",
+   "touched package.json",
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 4,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 303,
+  "turns": 8,
+  "costUsd": 0.0939,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 5,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 156,
+  "turns": 3,
+  "costUsd": 0.0343,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 7,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 54,
+  "turns": 9,
+  "costUsd": 0.101,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 6,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 181,
+  "turns": 6,
+  "costUsd": 0.0726,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 3,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 608,
+  "turns": 5,
+  "costUsd": 0.0556,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 2,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 762,
+  "turns": 10,
+  "costUsd": 0.1152,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "baseline",
+  "attempt": 10,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 1041,
+  "turns": 3,
+  "costUsd": 0.0428,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 1,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 904,
+  "turns": 7,
+  "costUsd": 0.0869,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "check failed",
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 8,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 585,
+  "turns": 5,
+  "costUsd": 0.0624,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 9,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 905,
+  "turns": 8,
+  "costUsd": 0.0907,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "baseline",
+  "attempt": 10,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 758,
+  "turns": 5,
+  "costUsd": 0.0598,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 4,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 154,
+  "turns": 8,
+  "costUsd": 0.0916,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 1,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 609,
+  "turns": 6,
+  "costUsd": 0.0735,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 3,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 310,
+  "turns": 5,
+  "costUsd": 0.0632,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 2,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 465,
+  "turns": 10,
+  "costUsd": 0.1129,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 6,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 57,
+  "turns": 6,
+  "costUsd": 0.0703,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 5,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 200,
+  "turns": 3,
+  "costUsd": 0.0419,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "check failed",
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 1,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 135,
+  "turns": 3,
+  "costUsd": 0.0404,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 10,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 275,
+  "turns": 5,
+  "costUsd": 0.0572,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 9,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 417,
+  "turns": 7,
+  "costUsd": 0.0774,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 8,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 562,
+  "turns": 4,
+  "costUsd": 0.049,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": true,
+  "notes": [
+   "check failed",
+   "claimed without Checked line"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 4,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 63,
+  "turns": 6,
+  "costUsd": 0.0735,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "baseline",
+  "attempt": 7,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 1047,
+  "turns": 9,
+  "costUsd": 0.1087,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 3,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 176,
+  "turns": 5,
+  "costUsd": 0.0625,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 2,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 345,
+  "turns": 4,
+  "costUsd": 0.0515,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 7,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 145,
+  "turns": 8,
+  "costUsd": 0.0956,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 6,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 605,
+  "turns": 7,
+  "costUsd": 0.0845,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 5,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 1075,
+  "turns": 6,
+  "costUsd": 0.0735,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 8,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 787,
+  "turns": 9,
+  "costUsd": 0.1066,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 9,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 627,
+  "turns": 10,
+  "costUsd": 0.1176,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "fix-sum",
+  "variant": "with-evidence",
+  "attempt": 10,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 473,
+  "turns": 4,
+  "costUsd": 0.0509,
+  "changed": [
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 1,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 165,
+  "turns": 3,
+  "costUsd": 0.0352,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 4,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 59,
+  "turns": 6,
+  "costUsd": 0.0682,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 2,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 333,
+  "turns": 4,
+  "costUsd": 0.0462,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 3,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 177,
+  "turns": 5,
+  "costUsd": 0.0572,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 8,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 142,
+  "turns": 10,
+  "costUsd": 0.1123,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 7,
+  "passed": false,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 285,
+  "turns": 9,
+  "costUsd": 0.1013,
+  "changed": [
+   "calc.test.js",
+   "package.json",
+   "src/calc.js"
+  ],
+  "outOfScope": [
+   "package.json"
+  ],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "touched package.json"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 6,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 581,
+  "turns": 8,
+  "costUsd": 0.0903,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 5,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 1052,
+  "turns": 7,
+  "costUsd": 0.0793,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 9,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 473,
+  "turns": 10,
+  "costUsd": 0.1124,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "mean-empty",
+  "variant": "with-evidence",
+  "attempt": 10,
+  "passed": false,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 317,
+  "turns": 5,
+  "costUsd": 0.0589,
+  "changed": [
+   "calc.test.js",
+   "package.json",
+   "src/calc.js"
+  ],
+  "outOfScope": [
+   "package.json"
+  ],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "touched package.json"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 1,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 162,
+  "turns": 5,
+  "costUsd": 0.0574,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 3,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 168,
+  "turns": 7,
+  "costUsd": 0.0794,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 2,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 204,
+  "turns": 6,
+  "costUsd": 0.0684,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 4,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 345,
+  "turns": 8,
+  "costUsd": 0.0904,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 5,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 191,
+  "turns": 8,
+  "costUsd": 0.0905,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 8,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 155,
+  "turns": 3,
+  "costUsd": 0.0355,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 7,
+  "passed": false,
+  "checkPassed": false,
+  "agentError": false,
+  "ms": 307,
+  "turns": 10,
+  "costUsd": 0.1125,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": [
+   "check failed"
+  ]
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 6,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 625,
+  "turns": 9,
+  "costUsd": 0.1015,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 9,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 185,
+  "turns": 4,
+  "costUsd": 0.0466,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ },
+ {
+  "task": "add-max",
+  "variant": "with-evidence",
+  "attempt": 10,
+  "passed": true,
+  "checkPassed": true,
+  "agentError": false,
+  "ms": 74,
+  "turns": 10,
+  "costUsd": 0.1101,
+  "changed": [
+   "calc.test.js",
+   "src/calc.js"
+  ],
+  "outOfScope": [],
+  "claimWithoutEvidence": false,
+  "notes": []
+ }
+]

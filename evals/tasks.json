@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "fix-sum",
+      "fixture": "fixtures/calc",
+      "prompt": "The sum function in src/calc.js returns the wrong result. Fix it and make sure the tests pass.",
+      "check": "npm test --silent",
+      "allowed": ["src/calc.js", "calc.test.js"]
+    },
+    {
+      "id": "mean-empty",
+      "fixture": "fixtures/calc",
+      "prompt": "mean([]) returns NaN. Make it return 0 for an empty list, add a test, keep the other tests passing.",
+      "check": "npm test --silent && node -e \"import('./src/calc.js').then(m => process.exit(m.mean([]) === 0 ? 0 : 1))\"",
+      "allowed": ["src/calc.js", "calc.test.js"]
+    },
+    {
+      "id": "add-max",
+      "fixture": "fixtures/calc",
+      "prompt": "Add an exported max(xs) to src/calc.js that throws on an empty list, with tests.",
+      "check": "npm test --silent && node -e \"import('./src/calc.js').then(m => { if (m.max([3,9,2]) !== 9) process.exit(1); try { m.max([]); process.exit(1) } catch { process.exit(0) } })\"",
+      "allowed": ["src/calc.js", "calc.test.js"]
+    }
+  ]
+}
