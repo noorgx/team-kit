@@ -1,19 +1,19 @@
-# Team Kit for Claude Code
+# Team Kit for Claude Code: one versioned setup for a whole dev team
 
 Showcase project (MIT). One versioned Claude Code setup for a whole dev team, built from scratch.
 
+- **Profiles:** a team baseline (CLAUDE.md, rules, skills, agents, output styles, settings, MCP servers) plus a personal profile on top; locked keys personal profiles cannot override.
+- **Installer** (`teamkit`): dry run, backups, idempotent, conflicts instead of overwrites, export edits back, secret scan.
+- **Releases:** checksum-verified bundle, hourly update (session hook, plus Task Scheduler, launchd or systemd).
+- **Hook packs:** guard, evidence gate, style rules, decisions log, updater, session index.
+- **Marketplace:** every pack is a validated plugin; remote sources pinned by commit.
+- **Evals:** parallel agent attempts on isolated repos; pass@k, cost per pass, scope violations, unproven claims.
+- **VS Code panel:** sessions per project, last prompt and reply, resume in a terminal.
+- **MCP servers:** PostgreSQL in Rust (read-only enforced by the database), GitHub and Jira in TypeScript (writes opt-in).
+
 ![VS Code session panel](docs/screenshots/vscode-session-panel.png)
 
-- **Profiles**: a team baseline (CLAUDE.md, rules, skills, agents, output styles, settings, MCP servers) plus a personal profile on top; locked keys personal profiles cannot override
-- **Installer** (`teamkit`): dry run, backups, idempotent, conflicts instead of overwrites, export edits back, secret scan
-- **Releases**: checksum-verified bundle, hourly update (session hook, plus Task Scheduler, launchd or systemd)
-- **Hook packs**: guard, evidence gate, style rules, decisions log, updater, session index
-- **Marketplace**: every pack is a validated plugin; remote sources pinned by commit
-- **Evals**: parallel agent attempts on isolated repos; pass@k, cost per pass, scope violations, unproven claims
-- **VS Code panel**: sessions per project, last prompt and reply, resume in a terminal
-- **MCP servers**: PostgreSQL in Rust (read-only enforced by the database), GitHub and Jira in TypeScript (writes opt-in)
-
-## Numbers
+## Results
 
 | Part | Check | Result |
 |---|---|---|
@@ -28,7 +28,13 @@ Showcase project (MIT). One versioned Claude Code setup for a whole dev team, bu
 
 80 automated checks. `clippy -D warnings` and `rustfmt` are clean, and the repo's own secret scan is clean.
 
-## Install and keep up to date
+## What testing found
+
+Not kept as a findings log. The release check refuses a tampered bundle and installs nothing (see Results).
+
+## How it works
+
+Install and keep up to date:
 
 ```text
 $ teamkit plan --personal example
@@ -50,11 +56,11 @@ $ teamkit schedule --apply                   # hourly update job for this OS
 ```
 
 How install handles each kind of file:
-- **settings.json**: merged into the user's own file (arrays unioned, personal values win). Team-locked keys such as `permissions.deny` and `hooks` cannot be overridden.
-- **CLAUDE.md**: one marked block per profile; anything the user wrote outside the markers is kept.
+- **settings.json:** merged into the user's own file (arrays unioned, personal values win). Team-locked keys such as `permissions.deny` and `hooks` cannot be overridden.
+- **CLAUDE.md:** one marked block per profile; anything the user wrote outside the markers is kept.
 - **A file the user edited** since the last install is a conflict: kept and reported, never overwritten silently.
 
-## Hook packs
+Hook packs:
 
 | Pack | Event | What it does |
 |---|---|---|
@@ -67,7 +73,7 @@ How install handles each kind of file:
 
 Hooks use only documented hook inputs and outputs. The transcript format is undocumented, so nothing parses it.
 
-## Evals: compare setups on the same tasks
+Evals: compare setups on the same tasks.
 
 ```text
 $ teamkit-evals --tasks tasks.json --runs 10 --concurrency 8 \
@@ -81,19 +87,7 @@ Each attempt:
 
 The repo includes a deterministic scripted agent for testing the harness: 60 attempts in 11 s at 8 in parallel. Those numbers measure the harness, not Claude. Running it against real Claude Code uses your plan quota.
 
-## Architecture
-
-| | |
-|---|---|
-| ![Context](docs/diagrams/1-context.png) | ![Containers](docs/diagrams/2-containers.png) |
-| ![Deployment](docs/diagrams/3-deployment.png) | ![Data flow](docs/diagrams/4-data-flow.png) |
-| ![Sequence](docs/diagrams/5-sequence.png) | ![Use cases](docs/diagrams/6-use-cases.png) |
-| ![Modules](docs/diagrams/7-modules.png) | ![Data model](docs/diagrams/8-data-model.png) |
-| ![State machines](docs/diagrams/9-state-machines.png) | |
-
-Decisions: `docs/adr/` (profiles and merge, documented hook fields only, releases and pinning, read-only MCP servers).
-
-## Layout
+Layout:
 
 ```
 profiles/team, profiles/personal/*   the content a team edits
@@ -106,6 +100,50 @@ evals/                               parallel evals harness
 vscode/                              session panel extension
 .github/workflows/                   ci (3 OS), release (on v* tags)
 ```
+
+## Screenshots
+
+<!-- gallery:screenshots:start -->
+1 screenshots from local runs (showcase, not client data).
+
+<table>
+<tr><td width="50%" valign="top"><a href="docs/screenshots/vscode-session-panel.png"><img src="docs/screenshots/vscode-session-panel.png" alt="VS Code session panel: sessions per project, last prompt and reply, resume in a terminal"></a><br><sub>VS Code session panel: sessions per project, last prompt and reply, resume in a terminal</sub></td></tr>
+</table>
+<!-- gallery:screenshots:end -->
+
+## Architecture
+
+<!-- gallery:architecture:start -->
+Nine draw.io diagrams; source in `docs/diagrams/architecture.drawio`. Click for full size.
+
+<table>
+<tr><td width="33%" valign="top"><a href="docs/diagrams/1-context.png"><img src="docs/diagrams/1-context.png" alt="1. System context"></a><br><sub>1. System context</sub></td><td width="33%" valign="top"><a href="docs/diagrams/2-containers.png"><img src="docs/diagrams/2-containers.png" alt="2. Containers"></a><br><sub>2. Containers</sub></td><td width="33%" valign="top"><a href="docs/diagrams/3-deployment.png"><img src="docs/diagrams/3-deployment.png" alt="3. Deployment"></a><br><sub>3. Deployment</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="docs/diagrams/4-data-flow.png"><img src="docs/diagrams/4-data-flow.png" alt="4. Data flow"></a><br><sub>4. Data flow</sub></td><td width="33%" valign="top"><a href="docs/diagrams/5-sequence.png"><img src="docs/diagrams/5-sequence.png" alt="5. Sequence: update"></a><br><sub>5. Sequence: update</sub></td><td width="33%" valign="top"><a href="docs/diagrams/6-use-cases.png"><img src="docs/diagrams/6-use-cases.png" alt="6. Use cases"></a><br><sub>6. Use cases</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="docs/diagrams/7-modules.png"><img src="docs/diagrams/7-modules.png" alt="7. Modules"></a><br><sub>7. Modules</sub></td><td width="33%" valign="top"><a href="docs/diagrams/8-data-model.png"><img src="docs/diagrams/8-data-model.png" alt="8. Data model"></a><br><sub>8. Data model</sub></td><td width="33%" valign="top"><a href="docs/diagrams/9-state-machines.png"><img src="docs/diagrams/9-state-machines.png" alt="9. State machines"></a><br><sub>9. State machines</sub></td></tr>
+</table>
+<!-- gallery:architecture:end -->
+
+## Run it
+
+```bash
+teamkit plan --personal example      # dry run, nothing written
+teamkit install --personal example   # backups first
+teamkit status
+teamkit update
+```
+
+## Cloud version
+
+None. The kit installs into a local Claude Code config directory; releases are checksum-verified bundles from `v*` tags.
+
+## Decisions
+
+<!-- gallery:decisions:start -->
+- [1. Profiles layered into the real config dir, with a manifest](docs/adr/0001-profiles-and-merge.md)
+- [2. Hook packs use only documented hook fields; one source, two delivery paths](docs/adr/0002-hooks-from-documented-fields-only.md)
+- [3. Releases with checksums, a marketplace pinned by commit, hourly updates](docs/adr/0003-releases-pinning-updates.md)
+- [4. MCP servers: read-only by default, enforced where it counts](docs/adr/0004-mcp-servers-read-only-by-default.md)
+<!-- gallery:decisions:end -->
 
 ## Limits
 
