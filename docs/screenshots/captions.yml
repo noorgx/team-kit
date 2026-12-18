@@ -1,1 +1,4 @@
-vscode-session-panel.png: "VS Code session panel: sessions per project, last prompt and reply, resume in a terminal"
+01-vscode-session-panel.png: "VS Code session panel: sessions per project, last prompt and reply, resume in a terminal"
+02-plan-dry-run.png: "Dry run into an empty config dir: 16 new files, MCP add commands printed, nothing written"
+03-local-edit-conflict.png: "After a local edit: status flags the file, the next plan reports a conflict instead of overwriting"
+04-tests.png: "Installer tests 16 of 16, hook pack tests 34 of 34"

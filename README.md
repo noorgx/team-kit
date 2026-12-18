@@ -11,7 +11,7 @@ Showcase project (MIT). One versioned Claude Code setup for a whole dev team, bu
 - **VS Code panel:** sessions per project, last prompt and reply, resume in a terminal.
 - **MCP servers:** PostgreSQL in Rust (read-only enforced by the database), GitHub and Jira in TypeScript (writes opt-in).
 
-![VS Code session panel](docs/screenshots/vscode-session-panel.png)
+![VS Code session panel](docs/screenshots/01-vscode-session-panel.png)
 
 ## Results
 
@@ -30,7 +30,9 @@ Showcase project (MIT). One versioned Claude Code setup for a whole dev team, bu
 
 ## What testing found
 
-Not kept as a findings log. The release check refuses a tampered bundle and installs nothing (see Results).
+- **Release:** a tampered bundle is refused and nothing is installed (see Results).
+- **Broken `teamkit` command (fixed):** `bin` pointed to `dist/cli.js`, but the build writes `dist/src/cli.js`. CI called the right path, so tests passed while an installed `teamkit` command would fail. Found on a fresh run for the screenshots; `bin` now points to the built file.
+- **Local edits:** a CLAUDE.md note outside the kit's markers stayed after re-plan (15 unchanged); an edited agent file became a conflict, not an overwrite.
 
 ## How it works
 
@@ -104,10 +106,11 @@ vscode/                              session panel extension
 ## Screenshots
 
 <!-- gallery:screenshots:start -->
-1 screenshots from local runs (showcase, not client data).
+4 screenshots from local runs (showcase, not client data).
 
 <table>
-<tr><td width="50%" valign="top"><a href="docs/screenshots/vscode-session-panel.png"><img src="docs/screenshots/vscode-session-panel.png" alt="VS Code session panel: sessions per project, last prompt and reply, resume in a terminal"></a><br><sub>VS Code session panel: sessions per project, last prompt and reply, resume in a terminal</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="docs/screenshots/01-vscode-session-panel.png"><img src="docs/screenshots/01-vscode-session-panel.png" alt="VS Code session panel: sessions per project, last prompt and reply, resume in a terminal"></a><br><sub>VS Code session panel: sessions per project, last prompt and reply, resume in a terminal</sub></td><td width="50%" valign="top"><a href="docs/screenshots/02-plan-dry-run.png"><img src="docs/screenshots/02-plan-dry-run.png" alt="Dry run into an empty config dir: 16 new files, MCP add commands printed, nothing written"></a><br><sub>Dry run into an empty config dir: 16 new files, MCP add commands printed, nothing written</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="docs/screenshots/03-local-edit-conflict.png"><img src="docs/screenshots/03-local-edit-conflict.png" alt="After a local edit: status flags the file, the next plan reports a conflict instead of overwriting"></a><br><sub>After a local edit: status flags the file, the next plan reports a conflict instead of overwriting</sub></td><td width="50%" valign="top"><a href="docs/screenshots/04-tests.png"><img src="docs/screenshots/04-tests.png" alt="Installer tests 16 of 16, hook pack tests 34 of 34"></a><br><sub>Installer tests 16 of 16, hook pack tests 34 of 34</sub></td></tr>
 </table>
 <!-- gallery:screenshots:end -->
 
